@@ -34,7 +34,6 @@ Information Systems undergraduate at the State University of Amazonas (UEA) and 
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **Sistema de Ensalamento – EST/UEA** *(institucional, privado)* | Sistema de alocação de salas e horários para a Coordenação de Qualidade da Escola Superior de Tecnologia | TypeScript |
 | [**Cliente-Servidor FTP**](https://github.com/Clewertton/redes-cliente-servidor) | Servidor FTP concorrente e cliente multithread sobre TCP, multiplataforma e com 16 testes automatizados | C |
 | [**Algoritmos e Estruturas de Dados II**](https://github.com/Clewertton/aed2) | Avaliação empírica de algoritmos de ordenação e fila de prioridades com heap | C |
 | [**Bug Classifier NLP**](https://github.com/Clewertton/bug-classifier-nlp) *(em desenvolvimento)* | Classificação de bugs e previsão de severidade a partir de descrições textuais | Python · NLP · ML |
@@ -47,7 +46,6 @@ Information Systems undergraduate at the State University of Amazonas (UEA) and 
 **Linguagens**<br>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
