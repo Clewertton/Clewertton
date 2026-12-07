@@ -34,8 +34,7 @@ Information Systems undergraduate at the State University of Amazonas (UEA) and 
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **Sistema de Ensalamento – EST/UEA** *(institucional, privado)* | Sistema de alocação de salas e horários para a Coordenação de Qualidade da Escola Superior de Tecnologia | TypeScript |
-| **Cliente-Servidor FTP** *(privado)* | Implementação de um cliente e servidor FTP com sockets | C |
+| **Cliente-Servidor FTP** | Implementação de um cliente e servidor FTP com sockets | C |
 | [**Algoritmos e Estruturas de Dados II**](https://github.com/Clewertton/aed2) | Avaliação empírica de algoritmos de ordenação e fila de prioridades com heap | C |
 | [**Bug Classifier NLP**](https://github.com/Clewertton/bug-classifier-nlp) *(em desenvolvimento)* | Classificação de bugs e previsão de severidade a partir de descrições textuais | Python · NLP · ML |
 | [**Portfólio**](https://clewertton.github.io/portfolio/) | Site pessoal responsivo | HTML · CSS · JavaScript |
